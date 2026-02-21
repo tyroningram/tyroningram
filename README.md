@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey there! ✌🏾
 
-<!--
-**tyroningram/tyroningram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **Tyron** — a Payment Integration Specialist -> **Consultant**.  
+I help **platforms/marketplaces** launch payouts + onboarding - lean + shippable.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on:
+### Flagship: **FitPlan Link**
+A web-first platform for **DACH fitness coaches/influencers/personal trainers** to sell **fitness plans** through a single share link.
+These plans can then be used on the associated workout app by customers, clients, and trainers.
+
+---
+
+## Focus areas 
+- Account onboarding & verification 
+- Money movement architecture & Funds flow
+- Payout mechanics 
+- Webhooks reliability - signature verification, idempotency, retries.
+- Disputes/refunds support playbooks
+
+---
+
+## Tech stack
+- **Python** | FastAPI
+- JavaScript | React
+- SQL | SQLite
+- Bash | Stripe CLI
+
+--- 
+###  Put on a Tie - at least once per week! 
